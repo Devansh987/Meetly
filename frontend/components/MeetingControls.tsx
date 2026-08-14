@@ -2,7 +2,7 @@
 
 import {
   Mic, MicOff, Video, VideoOff, MonitorUp, Users, MessageSquare,
-  Smile, MoreHorizontal, PhoneOff, Hand, Record
+  Smile, MoreHorizontal, PhoneOff, Hand
 } from "lucide-react";
 
 interface MeetingControlsProps {

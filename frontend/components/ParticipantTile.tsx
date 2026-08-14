@@ -15,7 +15,7 @@ const AVATAR_GRADIENTS = [
 interface ParticipantTileProps {
   participant: LocalParticipant;
   index: number;
-  videoRef?: React.RefObject<HTMLVideoElement>;
+  videoRef?: React.RefObject<HTMLVideoElement | null>;
   isHost?: boolean;
 }
 
