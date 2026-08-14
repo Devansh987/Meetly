@@ -2,6 +2,7 @@ services:
   - type: web
     name: zoom-clone-backend
     runtime: python
+    plan: free
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
@@ -9,8 +10,4 @@ services:
       - key: FRONTEND_URL
         sync: false          # Set this in Render dashboard after frontend deploys
       - key: DATABASE_URL
-        value: sqlite:////data/zoom_clone.db
-    disk:
-      name: sqlite-data
-      mountPath: /data
-      sizeGB: 1
+        value: sqlite:///./zoom_clone.db
